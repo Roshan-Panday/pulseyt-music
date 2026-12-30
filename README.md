@@ -4,11 +4,13 @@
 
 **A sleek, login-free Windows desktop client for YouTube Music with synced lyrics, local playlists, a 10-band EQ, beat-reactive visuals, and a translucent floating mini-player.**
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-1f2937?style=flat-square&logo=windows)](https://github.com/Roshan-Panday/pulseyt-music/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-1f2937?style=flat-square&logo=windows)](https://github.com/Roshan-Panday/pulseyt-music/releases/download/v1.0.0/PulseYT.Music-Setup-1.0.0-x64.exe)
 [![Electron](https://img.shields.io/badge/Electron-45-1f2937?style=flat-square&logo=electron)](https://www.electronjs.org/)
 [![License](https://img.shields.io/badge/License-MIT-1f2937?style=flat-square)](./LICENSE)
 [![Login](https://img.shields.io/badge/Login-No%20Login%20Required-1f2937?style=flat-square)](#known-issues--limitations)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-1f2937?style=flat-square)](https://github.com/Roshan-Panday/pulseyt-music/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-1f2937?style=flat-square)](https://github.com/Roshan-Panday/pulseyt-music/releases/tag/v1.0.0)
+
+[![Download Windows Installer (.exe)](https://img.shields.io/badge/Download%20v1.0.0-Windows%20Installer%20(.exe)-2563eb?style=for-the-badge&logo=windows)](https://github.com/Roshan-Panday/pulseyt-music/releases/download/v1.0.0/PulseYT.Music-Setup-1.0.0-x64.exe)
 
 *Authored by **Roshan Panday** · Unofficial Open-Source Desktop Client*
 
@@ -57,9 +59,9 @@
 ## How to Install & Use
 
 ### 1. Install on Windows
-1. Download `PulseYT Music-Setup-1.0.0-x64.exe` from the **Releases** page.
-2. Because this open-source binary is unsigned, Windows Defender SmartScreen may show a warning on first launch — click **More info** → **Run anyway**.
-3. Follow the installer steps and launch **PulseYT Music**.
+1. **Direct Download:** Click [**PulseYT.Music-Setup-1.0.0-x64.exe**](https://github.com/Roshan-Panday/pulseyt-music/releases/download/v1.0.0/PulseYT.Music-Setup-1.0.0-x64.exe) to download the Windows installer directly (or view the [v1.0.0 Releases page](https://github.com/Roshan-Panday/pulseyt-music/releases/tag/v1.0.0)).
+2. Double-click the downloaded `.exe` file. Because this open-source binary is unsigned, Windows Defender SmartScreen may appear on first launch — click **More info** → **Run anyway**.
+3. Choose your install folder, finish the setup wizard, and launch **PulseYT Music** from the Start Menu or Desktop shortcut (works immediately with no Google sign-in required).
 
 ### 2. Play & Import Playlists (No Sign-In Needed)
 1. Click the **Local Library** icon in the Top Bar.
