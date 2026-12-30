@@ -1,0 +1,33 @@
+appId: dev.roshanpanday.pulseytmusic
+productName: PulseYT Music
+copyright: Copyright © 2026 Roshan Panday
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - build/icon.ico
+  - build/icon.png
+  - build/tray-icon.png
+  - package.json
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-Setup-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: PulseYT Music
+  uninstallDisplayName: PulseYT Music
+  deleteAppDataOnUninstall: false

@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+out/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local session, config, and runtime data
+*.log
+npm-debug.log*
+userData/
+Partitions/
+settings.json
+adblocker-engine.bin
+discord-client-id.txt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
